@@ -20,7 +20,7 @@ jobs:
         with:
           go-version-file: go.mod
       - name: Install baton
-        uses: ConductorOne/github-workflows/actions/get-baton@v2
+        uses: ConductorOne/github-workflows/actions/get-baton@v4
       - name: Build baton-asana
         run: go build ./cmd/baton-asana
       - name: Run tests for ${{ matrix.test-case }}
